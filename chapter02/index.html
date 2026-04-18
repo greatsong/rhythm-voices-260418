@@ -1,0 +1,572 @@
+<!DOCTYPE html><html lang="ko" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar class="astro-bguv2lll"> <head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>말에도 멜로디가 있다 — 프로소디로 보는 방언의 음악성 (2차시) | 세상의 모든 목소리 — 리듬과 데이터로 만나는 '언어 다양성' (시스템 검증판)</title><link rel="canonical" href="https://greatsong.github.io/rhythm-voices-260418/chapter02/"/><link rel="sitemap" href="/rhythm-voices-260418/sitemap-index.xml"/><script type="module" src="/rhythm-voices-260418/mermaid-init.js"></script><script type="module" src="/rhythm-voices-260418/toc-toggle.js"></script><link rel="shortcut icon" href="/rhythm-voices-260418/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v5.18.1"/><meta name="generator" content="Starlight v0.34.8"/><meta property="og:title" content="말에도 멜로디가 있다 — 프로소디로 보는 방언의 음악성 (2차시)"/><meta property="og:type" content="article"/><meta property="og:url" content="https://greatsong.github.io/rhythm-voices-260418/chapter02/"/><meta property="og:locale" content="ko"/><meta property="og:description"/><meta property="og:site_name" content="세상의 모든 목소리 — 리듬과 데이터로 만나는 '언어 다양성' (시스템 검증판)"/><meta name="twitter:card" content="summary_large_image"/><script>
+	window.StarlightThemeProvider = (() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+		return {
+			updatePickers(theme = storedTheme || 'auto') {
+				document.querySelectorAll('starlight-theme-select').forEach((picker) => {
+					const select = picker.querySelector('select');
+					if (select) select.value = theme;
+					/** @type {HTMLTemplateElement | null} */
+					const tmpl = document.querySelector(`#theme-icons`);
+					const newIcon = tmpl && tmpl.content.querySelector('.' + theme);
+					if (newIcon) {
+						const oldIcon = picker.querySelector('svg.label-icon');
+						if (oldIcon) {
+							oldIcon.replaceChildren(...newIcon.cloneNode(true).childNodes);
+						}
+					}
+				});
+			},
+		};
+	})();
+</script><template id="theme-icons"><svg aria-hidden="true" class="light astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg aria-hidden="true" class="dark astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg aria-hidden="true" class="auto astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></template><link rel="stylesheet" href="/rhythm-voices-260418/_astro/print.DNXP8c50.css" media="print"><link rel="stylesheet" href="/rhythm-voices-260418/_astro/index.DeaLp4ws.css"><script type="module" src="/rhythm-voices-260418/_astro/page.B1D-nYk3.js"></script></head> <body class="astro-bguv2lll"> <a href="#_top" class="astro-7q3lir66">콘텐츠로 이동</a>  <div class="page sl-flex astro-vrdttmbt"> <header class="header astro-vrdttmbt"><div class="header astro-kmkmnagf"> <div class="title-wrapper sl-flex astro-kmkmnagf"> <a href="/rhythm-voices-260418/" class="site-title sl-flex astro-m46x6ez3">  <span class="astro-m46x6ez3" translate="no"> 세상의 모든 목소리 — 리듬과 데이터로 만나는 &#39;언어 다양성&#39; (시스템 검증판) </span> </a>  </div> <div class="sl-flex print:hidden astro-kmkmnagf"> <site-search class="astro-kmkmnagf astro-v37mnknz" data-translations="{&#34;placeholder&#34;:&#34;검색&#34;}"> <button data-open-modal disabled aria-label="검색" aria-keyshortcuts="Control+K" class="astro-v37mnknz"> <svg aria-hidden="true" class="astro-v37mnknz astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg> <span class="sl-hidden md:sl-block astro-v37mnknz" aria-hidden="true">검색</span> <kbd class="sl-hidden md:sl-flex astro-v37mnknz" style="display: none;"> <kbd class="astro-v37mnknz">Ctrl</kbd><kbd class="astro-v37mnknz">K</kbd> </kbd> </button> <dialog style="padding:0" aria-label="검색" class="astro-v37mnknz"> <div class="dialog-frame sl-flex astro-v37mnknz">  <button data-close-modal class="sl-flex md:sl-hidden astro-v37mnknz"> 취소 </button> <div class="search-container astro-v37mnknz"> <div id="starlight__search" class="astro-v37mnknz"></div> </div> </div> </dialog> </site-search>  <script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script> <script type="module" src="/rhythm-voices-260418/_astro/Search.astro_astro_type_script_index_0_lang.DmRLTcth.js"></script>   </div> <div class="sl-hidden md:sl-flex print:hidden right-group astro-kmkmnagf"> <div class="sl-flex social-icons astro-kmkmnagf">  </div> <starlight-theme-select>  <label style="--sl-select-width: 6.25em" class="astro-4yphtoen"> <span class="sr-only astro-4yphtoen">테마 선택</span> <svg aria-hidden="true" class="icon label-icon astro-4yphtoen astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg> <select value="auto" autocomplete="off" class="astro-4yphtoen"> <option value="dark" class="astro-4yphtoen">어두운 테마</option><option value="light" class="astro-4yphtoen">밝은 테마</option><option value="auto" selected class="astro-4yphtoen">자동</option> </select> <svg aria-hidden="true" class="icon caret astro-4yphtoen astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg> </label>  </starlight-theme-select>  <script>
+	StarlightThemeProvider.updatePickers();
+</script> <script type="module">const r="starlight-theme",o=e=>e==="auto"||e==="dark"||e==="light"?e:"auto",c=()=>o(typeof localStorage<"u"&&localStorage.getItem(r));function n(e){typeof localStorage<"u"&&localStorage.setItem(r,e==="light"||e==="dark"?e:"")}const l=()=>matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";function t(e){StarlightThemeProvider.updatePickers(e),document.documentElement.dataset.theme=e==="auto"?l():e,n(e)}matchMedia("(prefers-color-scheme: light)").addEventListener("change",()=>{c()==="auto"&&t("auto")});class s extends HTMLElement{constructor(){super(),t(c()),this.querySelector("select")?.addEventListener("change",a=>{a.currentTarget instanceof HTMLSelectElement&&t(o(a.currentTarget.value))})}}customElements.define("starlight-theme-select",s);</script> <script type="module">class s extends HTMLElement{constructor(){super();const e=this.querySelector("select");e&&(e.addEventListener("change",t=>{t.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=t.currentTarget.value)}),window.addEventListener("pageshow",t=>{if(!t.persisted)return;const n=e.querySelector("option[selected]")?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}}customElements.define("starlight-lang-select",s);</script> </div> </div> </header> <nav class="sidebar print:hidden astro-vrdttmbt" aria-label="메인"> <starlight-menu-button class="print:hidden astro-jif73yzw"> <button aria-expanded="false" aria-label="메뉴" aria-controls="starlight__sidebar" class="sl-flex md:sl-hidden astro-jif73yzw"> <svg aria-hidden="true" class="open-menu astro-jif73yzw astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg> <svg aria-hidden="true" class="close-menu astro-jif73yzw astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg> </button> </starlight-menu-button> <script type="module">class s extends HTMLElement{constructor(){super(),this.btn=this.querySelector("button"),this.btn.addEventListener("click",()=>this.toggleExpanded());const t=this.closest("nav");t&&t.addEventListener("keyup",e=>this.closeOnEscape(e))}setExpanded(t){this.setAttribute("aria-expanded",String(t)),document.body.toggleAttribute("data-mobile-menu-expanded",t)}toggleExpanded(){this.setExpanded(this.getAttribute("aria-expanded")!=="true")}closeOnEscape(t){t.code==="Escape"&&(this.setExpanded(!1),this.btn.focus())}}customElements.define("starlight-menu-button",s);</script>   <div id="starlight__sidebar" class="sidebar-pane astro-vrdttmbt"> <div class="sidebar-content sl-flex astro-vrdttmbt"> <sl-sidebar-state-persist data-hash="1sslp2j" class="astro-kku4brbg"> <script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script>  <ul class="top-level astro-3ii7xxms"> <li class="astro-3ii7xxms"> <details open class="astro-3ii7xxms"> <sl-sidebar-restore data-index="0"></sl-sidebar-restore> <summary class="astro-3ii7xxms"> <div class="group-label astro-3ii7xxms"> <span class="large astro-3ii7xxms">Part 1. 질문의 시작 — 언어 권력 해부하기</span>  </div> <svg aria-hidden="true" class="caret astro-3ii7xxms astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg> </summary> <ul class="astro-3ii7xxms"> <li class="astro-3ii7xxms"> <a href="/rhythm-voices-260418/chapter01/" aria-current="false" class="astro-3ii7xxms"> <span class="astro-3ii7xxms">왜 표준어만 부르는 걸까? — 핵심 질문과 문제 상황 만나기 (1차시)</span>  </a> </li> </ul>  </details> </li><li class="astro-3ii7xxms"> <details open class="astro-3ii7xxms"> <sl-sidebar-restore data-index="1"></sl-sidebar-restore> <summary class="astro-3ii7xxms"> <div class="group-label astro-3ii7xxms"> <span class="large astro-3ii7xxms">Part 2. 리듬을 발견하다 — 프로소디와 방언</span>  </div> <svg aria-hidden="true" class="caret astro-3ii7xxms astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg> </summary> <ul class="astro-3ii7xxms"> <li class="astro-3ii7xxms"> <a href="/rhythm-voices-260418/chapter02/" aria-current="page" class="astro-3ii7xxms"> <span class="astro-3ii7xxms">말에도 멜로디가 있다 — 프로소디로 보는 방언의 음악성 (2차시)</span>  </a> </li> </ul>  </details> </li> </ul>   <script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script> </sl-sidebar-state-persist>  <div class="md:sl-hidden"> <div class="mobile-preferences sl-flex astro-wu23bvmt"> <div class="social-icons astro-wu23bvmt">  </div> <starlight-theme-select>  <label style="--sl-select-width: 6.25em" class="astro-4yphtoen"> <span class="sr-only astro-4yphtoen">테마 선택</span> <svg aria-hidden="true" class="icon label-icon astro-4yphtoen astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg> <select value="auto" autocomplete="off" class="astro-4yphtoen"> <option value="dark" class="astro-4yphtoen">어두운 테마</option><option value="light" class="astro-4yphtoen">밝은 테마</option><option value="auto" selected class="astro-4yphtoen">자동</option> </select> <svg aria-hidden="true" class="icon caret astro-4yphtoen astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg> </label>  </starlight-theme-select>  <script>
+	StarlightThemeProvider.updatePickers();
+</script>   </div>  </div> </div> </div> </nav> <div class="main-frame astro-vrdttmbt">  <script type="module">const a=document.getElementById("starlight__sidebar"),n=a?.querySelector("sl-sidebar-state-persist"),o="sl-sidebar-state",i=()=>{let t=[];const e=n?.dataset.hash||"";try{const s=sessionStorage.getItem(o),r=JSON.parse(s||"{}");Array.isArray(r.open)&&r.hash===e&&(t=r.open)}catch{}return{hash:e,open:t,scroll:a?.scrollTop||0}},c=t=>{try{sessionStorage.setItem(o,JSON.stringify(t))}catch{}},d=()=>c(i()),l=(t,e)=>{const s=i();s.open[e]=t,c(s)};n?.addEventListener("click",t=>{if(!(t.target instanceof Element))return;const e=t.target.closest("summary")?.closest("details");if(!e)return;const s=e.querySelector("sl-sidebar-restore"),r=parseInt(s?.dataset.index||"");isNaN(r)||l(!e.open,r)});addEventListener("visibilitychange",()=>{document.visibilityState==="hidden"&&d()});addEventListener("pageHide",d);</script> <div class="lg:sl-flex astro-67yu43on"> <aside class="right-sidebar-container print:hidden astro-67yu43on"> <div class="right-sidebar astro-67yu43on"> <script type="module" src="/rhythm-voices-260418/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C181hMzK.js"></script><script type="module" src="/rhythm-voices-260418/_astro/TableOfContents.astro_astro_type_script_index_0_lang.CKWWgpjV.js"></script><div class="lg:sl-hidden astro-pb3aqygn"><mobile-starlight-toc data-min-h="2" data-max-h="3" class="astro-doynk5tl"><nav aria-labelledby="starlight__on-this-page--mobile" class="astro-doynk5tl"><details id="starlight__mobile-toc" class="astro-doynk5tl"><summary id="starlight__on-this-page--mobile" class="sl-flex astro-doynk5tl"><div class="toggle sl-flex astro-doynk5tl">목차<svg aria-hidden="true" class="caret astro-doynk5tl astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></div><span class="display-current astro-doynk5tl"></span></summary><div class="dropdown astro-doynk5tl"><ul class="isMobile astro-g2bywc46" style="--depth: 0;"> <li class="astro-g2bywc46" style="--depth: 0;"> <a href="#_top" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">개요</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-이-차시에서-학생이-도달할-지점" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🎯 이 차시에서 학생이 도달할 지점</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-왜-이-차시를-하나요-선생님께-드리는-짧은-편지" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">💌 왜 이 차시를 하나요? (선생님께 드리는 짧은 편지)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-핵심-개념-교사-선이해용-학생에게는-step-2에서-짧게-전달" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">📚 핵심 개념 (교사 선이해용, 학생에게는 Step 2에서 짧게 전달)</span> </a> <ul class="isMobile astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#개념-1-프로소디prosody란" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">개념 1. 프로소디(Prosody)란?</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#개념-2-방언의-프로소디는-왜-음악적으로-느껴지나" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">개념 2. 방언의 프로소디는 왜 “음악적”으로 느껴지나?</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#️-50분-타임라인" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🗂️ 50분 타임라인</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-step-1-어느-쪽이-더-노래-같아요--블라인드-듣기-8분" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔨 Step 1: “어느 쪽이 더 노래 같아요?” — 블라인드 듣기 (8분)</span> </a> <ul class="isMobile astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#이-활동의-의도" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">이 활동의 의도</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#사전-준비" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">사전 준비</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-스크립트-도입" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 스크립트 (도입)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예상-학생-반응--교사-대응" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예상 학생 반응 &amp; 교사 대응</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-유의사항" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 유의사항</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-step-2-화면에-그려지는-목소리--피치-곡선-시범-15분" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔨 Step 2: 화면에 그려지는 목소리 — 피치 곡선 시범 (15분)</span> </a> <ul class="isMobile astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#이-활동의-의도-1" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">이 활동의 의도</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-스크립트-개념-도입" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 스크립트 (개념 도입)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#세-요소-짚어주기-각-2분씩-총-6분" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">세 요소 짚어주기 (각 2분씩, 총 6분)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#학생-배포용-요약표-학습지에-인쇄" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">학생 배포용 요약표 (학습지에 인쇄)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#도구-시연-남은-시간-약-6분" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">도구 시연 (남은 시간, 약 6분)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예상-학생-반응--교사-대응-1" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예상 학생 반응 &amp; 교사 대응</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-유의사항-1" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 유의사항</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-step-3-내-목소리는-무슨-모양--짝-녹음--분석-17분" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔨 Step 3: 내 목소리는 무슨 모양? — 짝 녹음 &amp; 분석 (17분)</span> </a> <ul class="isMobile astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#이-활동의-의도-2" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">이 활동의 의도</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#활동-흐름" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">활동 흐름</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-스크립트-지시" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 스크립트 (지시)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#학생-학습지-배포용--마크다운-표" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">학생 학습지 (배포용 · 마크다운 표)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예상-학생-반응--교사-대응-2" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예상 학생 반응 &amp; 교사 대응</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-유의사항-2" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 유의사항</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#트러블슈팅" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">트러블슈팅</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-step-4-내-방언의-프로소디적-매력--한-단락-글쓰기-10분" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔨 Step 4: “내 방언의 프로소디적 매력” — 한 단락 글쓰기 (10분)</span> </a> <ul class="isMobile astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#이-활동의-의도-3" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">이 활동의 의도</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-스크립트" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 스크립트</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#글쓰기-틀-학습지-하단" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">글쓰기 틀 (학습지 하단)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예시-답안-교사-참고용" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예시 답안 (교사 참고용)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#공유-남은-2-3분" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">공유 (남은 2-3분)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예상-학생-반응--교사-대응-3" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예상 학생 반응 &amp; 교사 대응</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#️-이-차시에서-조심할-점" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">⚠️ 이 차시에서 조심할 점</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-차시-정리--학생이-가져가야-할-것" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">✅ 차시 정리 — 학생이 가져가야 할 것</span> </a> <ul class="isMobile astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#점검-질문-종이-반제출-또는-구두" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">점검 질문 (종이 반제출 또는 구두)</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-3차시-미리보기" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔗 3차시 미리보기</span> </a> <ul class="isMobile astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#-부록-교사용-체크리스트-수업-전날" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">📎 부록: 교사용 체크리스트 (수업 전날)</span> </a>  </li> </ul>  </li> </ul> </div></details></nav></mobile-starlight-toc></div><div class="right-sidebar-panel sl-hidden lg:sl-block astro-pb3aqygn"><div class="sl-container astro-pb3aqygn"><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">목차</h2><ul class="astro-g2bywc46" style="--depth: 0;"> <li class="astro-g2bywc46" style="--depth: 0;"> <a href="#_top" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">개요</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-이-차시에서-학생이-도달할-지점" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🎯 이 차시에서 학생이 도달할 지점</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-왜-이-차시를-하나요-선생님께-드리는-짧은-편지" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">💌 왜 이 차시를 하나요? (선생님께 드리는 짧은 편지)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-핵심-개념-교사-선이해용-학생에게는-step-2에서-짧게-전달" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">📚 핵심 개념 (교사 선이해용, 학생에게는 Step 2에서 짧게 전달)</span> </a> <ul class="astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#개념-1-프로소디prosody란" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">개념 1. 프로소디(Prosody)란?</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#개념-2-방언의-프로소디는-왜-음악적으로-느껴지나" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">개념 2. 방언의 프로소디는 왜 “음악적”으로 느껴지나?</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#️-50분-타임라인" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🗂️ 50분 타임라인</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-step-1-어느-쪽이-더-노래-같아요--블라인드-듣기-8분" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔨 Step 1: “어느 쪽이 더 노래 같아요?” — 블라인드 듣기 (8분)</span> </a> <ul class="astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#이-활동의-의도" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">이 활동의 의도</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#사전-준비" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">사전 준비</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-스크립트-도입" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 스크립트 (도입)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예상-학생-반응--교사-대응" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예상 학생 반응 &amp; 교사 대응</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-유의사항" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 유의사항</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-step-2-화면에-그려지는-목소리--피치-곡선-시범-15분" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔨 Step 2: 화면에 그려지는 목소리 — 피치 곡선 시범 (15분)</span> </a> <ul class="astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#이-활동의-의도-1" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">이 활동의 의도</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-스크립트-개념-도입" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 스크립트 (개념 도입)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#세-요소-짚어주기-각-2분씩-총-6분" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">세 요소 짚어주기 (각 2분씩, 총 6분)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#학생-배포용-요약표-학습지에-인쇄" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">학생 배포용 요약표 (학습지에 인쇄)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#도구-시연-남은-시간-약-6분" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">도구 시연 (남은 시간, 약 6분)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예상-학생-반응--교사-대응-1" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예상 학생 반응 &amp; 교사 대응</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-유의사항-1" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 유의사항</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-step-3-내-목소리는-무슨-모양--짝-녹음--분석-17분" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔨 Step 3: 내 목소리는 무슨 모양? — 짝 녹음 &amp; 분석 (17분)</span> </a> <ul class="astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#이-활동의-의도-2" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">이 활동의 의도</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#활동-흐름" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">활동 흐름</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-스크립트-지시" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 스크립트 (지시)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#학생-학습지-배포용--마크다운-표" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">학생 학습지 (배포용 · 마크다운 표)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예상-학생-반응--교사-대응-2" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예상 학생 반응 &amp; 교사 대응</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-유의사항-2" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 유의사항</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#트러블슈팅" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">트러블슈팅</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-step-4-내-방언의-프로소디적-매력--한-단락-글쓰기-10분" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔨 Step 4: “내 방언의 프로소디적 매력” — 한 단락 글쓰기 (10분)</span> </a> <ul class="astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#이-활동의-의도-3" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">이 활동의 의도</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#교사-스크립트" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">교사 스크립트</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#글쓰기-틀-학습지-하단" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">글쓰기 틀 (학습지 하단)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예시-답안-교사-참고용" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예시 답안 (교사 참고용)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#공유-남은-2-3분" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">공유 (남은 2-3분)</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 1;"> <a href="#예상-학생-반응--교사-대응-3" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">예상 학생 반응 &amp; 교사 대응</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#️-이-차시에서-조심할-점" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">⚠️ 이 차시에서 조심할 점</span> </a>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-차시-정리--학생이-가져가야-할-것" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">✅ 차시 정리 — 학생이 가져가야 할 것</span> </a> <ul class="astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#점검-질문-종이-반제출-또는-구두" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">점검 질문 (종이 반제출 또는 구두)</span> </a>  </li> </ul>  </li><li class="astro-g2bywc46" style="--depth: 0;"> <a href="#-3차시-미리보기" class="astro-g2bywc46" style="--depth: 0;"> <span class="astro-g2bywc46" style="--depth: 0;">🔗 3차시 미리보기</span> </a> <ul class="astro-g2bywc46" style="--depth: 1;"> <li class="astro-g2bywc46" style="--depth: 1;"> <a href="#-부록-교사용-체크리스트-수업-전날" class="astro-g2bywc46" style="--depth: 1;"> <span class="astro-g2bywc46" style="--depth: 1;">📎 부록: 교사용 체크리스트 (수업 전날)</span> </a>  </li> </ul>  </li> </ul> </nav></starlight-toc></div></div> </div> </aside> <div class="main-pane astro-67yu43on">  <main data-pagefind-body class="astro-bguv2lll" lang="ko" dir="ltr">    <div class="content-panel astro-7nkwcw3z"> <div class="sl-container astro-7nkwcw3z"> <h1 id="_top" class="astro-j6tvhyss">말에도 멜로디가 있다 — 프로소디로 보는 방언의 음악성 (2차시)</h1>  </div> </div>  <div class="content-panel astro-7nkwcw3z"> <div class="sl-container astro-7nkwcw3z"> <div class="sl-markdown-content"> <blockquote>
+<p><strong>2차시 교사용 지도서 · 50분 · 음악(주) + 국어(보조)</strong></p>
+</blockquote>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-이-차시에서-학생이-도달할-지점">🎯 이 차시에서 학생이 도달할 지점</h2><a class="sl-anchor-link" href="#-이-차시에서-학생이-도달할-지점"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “🎯 이 차시에서 학생이 도달할 지점”</span></a></div>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> 프로소디의 세 요소(<strong>음높이·강세·리듬</strong>)를 자신의 말로 설명할 수 있다.</li>
+<li class="task-list-item"><input type="checkbox" disabled> 같은 문장의 표준어/방언 피치 곡선을 비교해 <strong>차이를 한 문장 이상으로 기술</strong>할 수 있다.</li>
+<li class="task-list-item"><input type="checkbox" disabled> “내 지역 방언의 프로소디적 매력”을 <strong>한 단락(5문장 내외)</strong>으로 쓸 수 있다.</li>
+</ul>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-왜-이-차시를-하나요-선생님께-드리는-짧은-편지">💌 왜 이 차시를 하나요? (선생님께 드리는 짧은 편지)</h2><a class="sl-anchor-link" href="#-왜-이-차시를-하나요-선생님께-드리는-짧은-편지"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “💌 왜 이 차시를 하나요? (선생님께 드리는 짧은 편지)”</span></a></div>
+<p>1차시에서 학생들은 방언을 “어휘의 다름”으로 만났습니다. 이번 차시는 한 걸음 더 들어갑니다. <strong>같은 단어, 같은 문장이어도 지역에 따라 “노래의 결”이 다르다</strong>는 것을 <strong>눈으로 보게</strong> 합니다.</p>
+<p>피치 곡선은 마법이 아닙니다. 학생의 목소리가 화면에서 <strong>선(line)</strong>이 되는 순간, 학생은 “내 말에도 멜로디가 있구나”를 몸으로 깨닫습니다. 이 깨달음이 이 차시의 전부입니다. 이론을 많이 넣지 마세요. <strong>들려주고, 보여주고, 쓰게 하세요.</strong></p>
+<p>준비물:</p>
+<ul>
+<li>교사용 노트북 + 스피커 + 빔프로젝터</li>
+<li>웹 피치 분석 도구 (권장: <strong>Vocaroo</strong>로 녹음 → <strong>Praat 웹버전</strong> 또는 <strong><a href="https://tony.sourceforge.net">https://tony.sourceforge.net</a></strong> 대안으로 온라인 피치 추출기. 사전 1회 테스트 필수)</li>
+<li>학생 스마트폰(짝당 1대 이상) — 녹음용</li>
+<li>학습지 1장(아래 표 포함)</li>
+</ul>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-핵심-개념-교사-선이해용-학생에게는-step-2에서-짧게-전달">📚 핵심 개념 (교사 선이해용, 학생에게는 Step 2에서 짧게 전달)</h2><a class="sl-anchor-link" href="#-핵심-개념-교사-선이해용-학생에게는-step-2에서-짧게-전달"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “📚 핵심 개념 (교사 선이해용, 학생에게는 Step 2에서 짧게 전달)”</span></a></div>
+<div class="sl-heading-wrapper level-h3"><h3 id="개념-1-프로소디prosody란">개념 1. 프로소디(Prosody)란?</h3><a class="sl-anchor-link" href="#개념-1-프로소디prosody란"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “개념 1. 프로소디(Prosody)란?”</span></a></div>
+<p>프로소디는 <strong>말에 얹히는 “노래의 층”</strong>입니다. 같은 가사를 누가 부르느냐에 따라 발라드가 되고 랩이 되듯, 같은 문장도 <strong>누가, 어디 말투로 말하느냐</strong>에 따라 다른 멜로디가 됩니다.</p>
+<p>학술적으로 프로소디는 분절음(자음·모음)을 넘어서 얹히는 <strong>초분절 요소</strong>를 말하며, 다음 세 가지로 분해됩니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>요소</th><th>음악 용어로 바꾸면</th><th>”밥 먹었나?”에서</th></tr></thead><tbody><tr><td><strong>음높이(Pitch)</strong></td><td>멜로디</td><td>문장 끝이 올라가는지 내려가는지</td></tr><tr><td><strong>강세(Stress)</strong></td><td>악센트·다이내믹</td><td>”밥”을 세게? “먹었”을 세게?</td></tr><tr><td><strong>리듬(Rhythm)</strong></td><td>박자·템포</td><td>음절을 빠르게 붙이나, 늘여서 끄나</td></tr></tbody></table>
+<div class="sl-heading-wrapper level-h3"><h3 id="개념-2-방언의-프로소디는-왜-음악적으로-느껴지나">개념 2. 방언의 프로소디는 왜 “음악적”으로 느껴지나?</h3><a class="sl-anchor-link" href="#개념-2-방언의-프로소디는-왜-음악적으로-느껴지나"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “개념 2. 방언의 프로소디는 왜 “음악적”으로 느껴지나?”</span></a></div>
+<p>표준어는 뉴스·교과서를 통해 <strong>“평탄화된 버전”</strong>으로 훈련됩니다. 반면 방언은 그 지역의 일상 대화 속에서 <strong>고저(高低) 대비가 그대로 살아있습니다.</strong> 특히 경상 방언은 <strong>성조(tone)에 가까운 고저 변화</strong>를, 전라 방언은 <strong>문장 끝의 늘어짐과 부드러운 하강</strong>을 특징으로 가집니다. 이 “살아있는 굴곡”이 청자에게 <strong>노래 같은 인상</strong>을 줍니다.</p>
+<blockquote>
+<p><strong>한 줄 정의</strong>: 프로소디 = 말의 멜로디 + 강약 + 박자. 방언은 이 세 요소가 표준어보다 <strong>선명하게 드러나는</strong> 말의 형태다.</p>
+</blockquote>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="️-50분-타임라인">🗂️ 50분 타임라인</h2><a class="sl-anchor-link" href="#️-50분-타임라인"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “🗂️ 50분 타임라인”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>시간</th><th>Step</th><th>활동</th></tr></thead><tbody><tr><td>0-8분</td><td>Step 1</td><td>블라인드 듣기 + 즉석 투표</td></tr><tr><td>8-23분</td><td>Step 2</td><td>교사 시범 — 피치 곡선 읽는 법</td></tr><tr><td>23-40분</td><td>Step 3</td><td>짝 녹음 + 내 목소리 피치 분석</td></tr><tr><td>40-50분</td><td>Step 4</td><td>한 단락 글쓰기 + 공유</td></tr></tbody></table>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-step-1-어느-쪽이-더-노래-같아요--블라인드-듣기-8분">🔨 Step 1: “어느 쪽이 더 노래 같아요?” — 블라인드 듣기 (8분)</h2><a class="sl-anchor-link" href="#-step-1-어느-쪽이-더-노래-같아요--블라인드-듣기-8분"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “🔨 Step 1: “어느 쪽이 더 노래 같아요?” — 블라인드 듣기 (8분)”</span></a></div>
+<div class="sl-heading-wrapper level-h3"><h3 id="이-활동의-의도">이 활동의 의도</h3><a class="sl-anchor-link" href="#이-활동의-의도"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “이 활동의 의도”</span></a></div>
+<p>이론 없이 <strong>귀로 먼저</strong> 방언의 음악성을 느끼게 합니다. 투표라는 장치로 학생이 <strong>판단의 주체</strong>가 되게 만들고, “왜 그렇게 들었나?”라는 질문으로 다음 Step의 개념 도입을 자연스럽게 끌어냅니다.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="사전-준비">사전 준비</h3><a class="sl-anchor-link" href="#사전-준비"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “사전 준비”</span></a></div>
+<p>같은 문장 <strong>“밥 먹었나?”</strong> (또는 “어디 갔다 왔노?”)를 세 버전으로 준비합니다.</p>
+<ul>
+<li>A: 표준어 (서울/뉴스 톤)</li>
+<li>B: 경상 방언 (부산/대구 화자)</li>
+<li>C: 전라 방언 (광주/전주 화자)</li>
+</ul>
+<blockquote>
+<p>💡 <strong>음원 확보 팁</strong>: 유튜브에서 “방언 인사말”, “지역별 같은 문장 비교” 키워드로 검색하거나, 국립국어원 ‘지역어 조사 보고서’ 음성자료, 또는 교내 해당 지역 출신 교사·학생 섭외로 녹음.</p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="교사-스크립트-도입">교사 스크립트 (도입)</h3><a class="sl-anchor-link" href="#교사-스크립트-도입"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “교사 스크립트 (도입)”</span></a></div>
+<blockquote>
+<p>“자, 여러분. 지금부터 똑같은 문장을 세 번 들려줄 거예요.
+가사는 다 똑같아요. ‘밥 먹었나?’
+근데 딱 한 가지만 집중해서 들어보세요. <strong>어느 쪽이 제일 노래 같아요?</strong>”</p>
+</blockquote>
+<p>(A, B, C 순서로 2회씩 재생. 지역명은 공개하지 않음.)</p>
+<blockquote>
+<p>“자, 손들어 투표할게요.
+A가 제일 노래 같다 — 손! B — 손! C — 손!
+이유도 한 명씩만 말해볼까요? 왜 그렇게 들었어요?”</p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="예상-학생-반응--교사-대응">예상 학생 반응 &#x26; 교사 대응</h3><a class="sl-anchor-link" href="#예상-학생-반응--교사-대응"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “예상 학생 반응 &#x26; 교사 대응”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>학생 반응</th><th>교사 대응</th></tr></thead><tbody><tr><td>”B(경상)요. 끝이 쫙 올라가서 랩 같아요."</td><td>"오, 끝이 올라간다고 느꼈구나. 그걸 오늘 <strong>음높이</strong>라고 부를 거예요."</td></tr><tr><td>"C(전라)요. 끝이 늘어져서 노래 같아요."</td><td>"늘어진다는 건 길게 끄는 거죠? 그게 <strong>리듬</strong>의 차이예요."</td></tr><tr><td>"A(표준)요. 제일 또박또박해서."</td><td>"또박또박은 ‘음악 같다’와는 좀 다른 느낌이죠? 왜 그럴까, 잠시 후에 답이 나와요."</td></tr><tr><td>"잘 모르겠어요 / 다 비슷해요."</td><td>"괜찮아요. 이따 화면으로 <strong>그림으로</strong> 보면 바로 알 거예요.”</td></tr></tbody></table>
+<div class="sl-heading-wrapper level-h3"><h3 id="교사-유의사항">교사 유의사항</h3><a class="sl-anchor-link" href="#교사-유의사항"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “교사 유의사항”</span></a></div>
+<ul>
+<li>투표 결과를 <strong>정답/오답으로 취급하지 마세요.</strong> “노래 같다”는 주관적 판단이 맞습니다.</li>
+<li>지역명은 <strong>Step 2 도입에서 공개</strong>합니다. 블라인드 상태에서 편견 없이 듣게 하세요.</li>
+<li>특정 지역 출신 학생이 있으면 사전에 귀띔. “너희 동네 말이 나올 거야, 부끄러워 말고 들어봐.”</li>
+</ul>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-step-2-화면에-그려지는-목소리--피치-곡선-시범-15분">🔨 Step 2: 화면에 그려지는 목소리 — 피치 곡선 시범 (15분)</h2><a class="sl-anchor-link" href="#-step-2-화면에-그려지는-목소리--피치-곡선-시범-15분"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “🔨 Step 2: 화면에 그려지는 목소리 — 피치 곡선 시범 (15분)”</span></a></div>
+<div class="sl-heading-wrapper level-h3"><h3 id="이-활동의-의도-1">이 활동의 의도</h3><a class="sl-anchor-link" href="#이-활동의-의도-1"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “이 활동의 의도”</span></a></div>
+<p>Step 1에서 <strong>귀로 느낀 차이</strong>를 <strong>눈으로 확인</strong>합니다. 교사가 같은 세 음원의 피치 곡선을 화면에 띄우고, 세 요소(음높이·강세·리듬)를 곡선 위에 직접 표시하며 설명합니다. 개념은 <strong>2개 이하</strong>로만 전달하세요.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="교사-스크립트-개념-도입">교사 스크립트 (개념 도입)</h3><a class="sl-anchor-link" href="#교사-스크립트-개념-도입"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “교사 스크립트 (개념 도입)”</span></a></div>
+<blockquote>
+<p>“아까 A, B, C 중에 누가 제일 노래 같다고 했죠?
+이게 사실은 A가 표준어, B가 경상도 말, C가 전라도 말이었어요.
+이제 <strong>왜 그렇게 들렸는지</strong>, 화면으로 보여줄게요.”</p>
+</blockquote>
+<p>화면에 피치 곡선 세 개를 나란히 띄웁니다.</p>
+<p><img src="/images/chapter02_img1.png" alt="같은 문장 &#x22;밥 먹었나?&#x22;를 표준어, 경상 방언, 전라 방언으로 발음한 세 피치 곡선을 위에서 아래로 나란히 배치한 교육용 그래프. 가로축은 시간(초), 세로축은 주파수(Hz). 표준어 곡선은 완만하고 끝이 살짝 올라감. 경상 방언 곡선은 고저차가 크고 &#x22;밥&#x22;에서 높이 튀어오름. 전라 방언 곡선은 끝부분이 길게 늘어지며 부드럽게 하강. 각 곡선 위에 &#x27;음높이&#x27;, &#x27;강세&#x27;, &#x27;리듬&#x27;이라는 한글 키워드 라벨이 화살표와 함께 표시됨."></p>
+<div class="sl-heading-wrapper level-h3"><h3 id="세-요소-짚어주기-각-2분씩-총-6분">세 요소 짚어주기 (각 2분씩, 총 6분)</h3><a class="sl-anchor-link" href="#세-요소-짚어주기-각-2분씩-총-6분"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “세 요소 짚어주기 (각 2분씩, 총 6분)”</span></a></div>
+<p><strong>① 음높이 (Pitch) — “선이 위로 올라가는가, 아래로 내려가는가”</strong></p>
+<blockquote>
+<p>“여기 B(경상) 보세요. ‘밥’ 발음할 때 선이 <strong>이렇게 확 튀어 올라가죠?</strong>
+표준어 A는 어때요? 거의 평평하죠.
+이게 <strong>음높이의 차이</strong>예요. 말이 노래처럼 들리는 첫 번째 이유.”</p>
+</blockquote>
+<p><strong>② 강세 (Stress) — “어디를 힘주어 말하는가”</strong></p>
+<blockquote>
+<p>“이번엔 C(전라) 봅시다. ‘먹었’에서 선이 두꺼워지고 살짝 눌리는 거 보이죠?
+여기에 힘이 들어간 거예요. 음악으로 치면 <strong>악센트</strong>.”</p>
+</blockquote>
+<p><strong>③ 리듬 (Rhythm) — “음절이 얼마나 빠른가, 늘어지는가”</strong></p>
+<blockquote>
+<p>“마지막. C를 다시 들어보세요. ‘나?’ 부분이 엄청 길게 늘어지죠?
+A는 딱 끊고, C는 질질 끄는 것. 이게 <strong>리듬의 차이</strong>예요.”</p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="학생-배포용-요약표-학습지에-인쇄">학생 배포용 요약표 (학습지에 인쇄)</h3><a class="sl-anchor-link" href="#학생-배포용-요약표-학습지에-인쇄"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “학생 배포용 요약표 (학습지에 인쇄)”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>요소</th><th>쉬운 말로</th><th>곡선에서 찾는 법</th></tr></thead><tbody><tr><td>음높이</td><td>멜로디의 오르내림</td><td>선이 위로 가나 아래로 가나</td></tr><tr><td>강세</td><td>어디를 세게 말하나</td><td>선이 두꺼워지거나 진한 부분</td></tr><tr><td>리듬</td><td>빠르기·끌기</td><td>곡선의 가로 길이</td></tr></tbody></table>
+<div class="sl-heading-wrapper level-h3"><h3 id="도구-시연-남은-시간-약-6분">도구 시연 (남은 시간, 약 6분)</h3><a class="sl-anchor-link" href="#도구-시연-남은-시간-약-6분"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “도구 시연 (남은 시간, 약 6분)”</span></a></div>
+<p>교사가 <strong>즉석에서 교사 본인의 목소리로 “밥 먹었나?”를 표준어와 본인 고향 말투 두 번 녹음</strong>해 피치 곡선을 추출해 보입니다.</p>
+<blockquote>
+<p>“자, 제가 직접 해볼게요. 먼저 표준어로… (녹음)
+이번엔 제 고향 말로… (녹음)
+자, 화면에 두 선이 떴어요. 이 둘이 어떻게 다른지 짝꿍이랑 30초 얘기해봐요.”</p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="예상-학생-반응--교사-대응-1">예상 학생 반응 &#x26; 교사 대응</h3><a class="sl-anchor-link" href="#예상-학생-반응--교사-대응-1"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “예상 학생 반응 &#x26; 교사 대응”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>학생 반응</th><th>교사 대응</th></tr></thead><tbody><tr><td>”와, 진짜 선이 다르네요!"</td><td>"그죠? 이걸 이제 <strong>여러분 목소리로</strong> 해볼 거예요."</td></tr><tr><td>"선생님 목소리 처음 들어요 ㅋㅋ”</td><td>(가볍게 받고 넘어가기) “녹음은 부끄러운 게 정상이에요. 저도 그래요."</td></tr><tr><td>"도구 어떻게 쓰는지 모르겠어요"</td><td>"다음 Step에서 짝꿍이랑 같이 합니다. 한 번만 보여드릴게요.”</td></tr></tbody></table>
+<div class="sl-heading-wrapper level-h3"><h3 id="교사-유의사항-1">교사 유의사항</h3><a class="sl-anchor-link" href="#교사-유의사항-1"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “교사 유의사항”</span></a></div>
+<ul>
+<li>도구는 <strong>사전에 반드시 1회 테스트.</strong> 학교 와이파이, 마이크 권한, 브라우저 호환성 확인.</li>
+<li>피치 추출이 안 되는 상황 대비 <strong>백업 이미지(미리 추출해둔 곡선 캡처)</strong>를 슬라이드에 준비.</li>
+<li>개념을 <strong>세 번 이상 반복하지 마세요.</strong> 학생은 Step 3에서 몸으로 익힙니다.</li>
+</ul>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-step-3-내-목소리는-무슨-모양--짝-녹음--분석-17분">🔨 Step 3: 내 목소리는 무슨 모양? — 짝 녹음 &#x26; 분석 (17분)</h2><a class="sl-anchor-link" href="#-step-3-내-목소리는-무슨-모양--짝-녹음--분석-17분"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “🔨 Step 3: 내 목소리는 무슨 모양? — 짝 녹음 &#x26; 분석 (17분)”</span></a></div>
+<div class="sl-heading-wrapper level-h3"><h3 id="이-활동의-의도-2">이 활동의 의도</h3><a class="sl-anchor-link" href="#이-활동의-의도-2"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “이 활동의 의도”</span></a></div>
+<p>학생이 <strong>직접 녹음하고, 자기 피치 곡선을 관찰</strong>합니다. 이 차시의 핵심 체험이며, <strong>학생 활동 시간이 교사 설명보다 길어야 합니다.</strong></p>
+<div class="sl-heading-wrapper level-h3"><h3 id="활동-흐름">활동 흐름</h3><a class="sl-anchor-link" href="#활동-흐름"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “활동 흐름”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>시간</th><th>내용</th></tr></thead><tbody><tr><td>2분</td><td>짝 구성 + 도구 접속 안내</td></tr><tr><td>6분</td><td>녹음 (각자 2개 버전)</td></tr><tr><td>6분</td><td>피치 곡선 추출 + 학습지 작성</td></tr><tr><td>3분</td><td>짝과 비교 대화</td></tr></tbody></table>
+<div class="sl-heading-wrapper level-h3"><h3 id="교사-스크립트-지시">교사 스크립트 (지시)</h3><a class="sl-anchor-link" href="#교사-스크립트-지시"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “교사 스크립트 (지시)”</span></a></div>
+<blockquote>
+<p>“자, 짝꿍이랑 둘이 한 팀이에요.
+각자 두 번씩 녹음할 거예요. 문장은 <strong>‘밥 먹었나?’</strong> 하나만.
+첫 번째는 <strong>평소 내 말투</strong>로, 두 번째는 <strong>표준어 뉴스 톤</strong>으로.”</p>
+</blockquote>
+<blockquote>
+<p>“녹음 끝나면 화면에 QR 띄워놨어요. 거기 들어가서 음성 올리면 피치 곡선이 뜹니다.
+곡선 뜨면 학습지 표에 <strong>세 줄로 기록</strong>해주세요. 이따 한 명씩 발표할 거예요.”</p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="학생-학습지-배포용--마크다운-표">학생 학습지 (배포용 · 마크다운 표)</h3><a class="sl-anchor-link" href="#학생-학습지-배포용--마크다운-표"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “학생 학습지 (배포용 · 마크다운 표)”</span></a></div>
+<p><strong>내 목소리 프로소디 관찰 기록</strong></p>
+<p>이름: ______________  짝꿍 이름: ______________</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>관찰 항목</th><th>내 평소 말투</th><th>표준어 뉴스 톤</th></tr></thead><tbody><tr><td>음높이 — 선이 어떻게 움직였나?</td><td></td><td></td></tr><tr><td>강세 — 어디가 가장 진했나?</td><td></td><td></td></tr><tr><td>리듬 — 어느 부분이 길게 늘어졌나?</td><td></td><td></td></tr></tbody></table>
+<p><strong>짝꿍과 비교하기</strong></p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> 나와 짝꿍의 곡선이 가장 다른 부분은? ______________</li>
+<li class="task-list-item"><input type="checkbox" disabled> 우리 둘 중 더 “노래 같은” 쪽은? 그 이유는? ______________</li>
+</ul>
+<div class="sl-heading-wrapper level-h3"><h3 id="예상-학생-반응--교사-대응-2">예상 학생 반응 &#x26; 교사 대응</h3><a class="sl-anchor-link" href="#예상-학생-반응--교사-대응-2"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “예상 학생 반응 &#x26; 교사 대응”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>상황</th><th>교사 대응</th></tr></thead><tbody><tr><td>”내 목소리 듣기 싫어요 ㅠㅠ"</td><td>"다 그래요. 2초만 참으면 돼요. 내용에 집중!"</td></tr><tr><td>"곡선이 너무 삐뚤빼뚤해요"</td><td>"그게 진짜 여러분 목소리예요. 평평하면 로봇이죠.”</td></tr><tr><td>도구 접속이 안 되는 팀</td><td>백업으로 교사 노트북 사용. 2팀 정도만 번갈아.</td></tr><tr><td>사투리 쓰기 부끄러워하는 학생</td><td>“‘평소 말투’면 돼요. 억지로 사투리 안 써도 돼요.”</td></tr><tr><td>빨리 끝낸 팀</td><td>”다른 문장(‘어디 가노?’ 등)으로 한 번 더 해보세요.”</td></tr></tbody></table>
+<div class="sl-heading-wrapper level-h3"><h3 id="교사-유의사항-2">교사 유의사항</h3><a class="sl-anchor-link" href="#교사-유의사항-2"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “교사 유의사항”</span></a></div>
+<ul>
+<li><strong>순회 지도 필수.</strong> 도구 오류가 발생하는 팀은 즉시 도와주세요.</li>
+<li>녹음 소음이 섞이지 않도록 <strong>교실 한 쪽 구석을 ‘녹음 존’으로 지정</strong>.</li>
+<li>사투리 없는 서울 출신 학생은 “평소 말투 vs 뉴스 앵커 흉내” 비교로 충분.</li>
+<li>피치 곡선이 잘 안 나오면 <strong>음원을 조금 크게</strong>, 문장을 <strong>또박또박 1.5초 이상</strong> 말하도록 안내.</li>
+</ul>
+<div class="sl-heading-wrapper level-h3"><h3 id="트러블슈팅">트러블슈팅</h3><a class="sl-anchor-link" href="#트러블슈팅"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “트러블슈팅”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>문제</th><th>해결</th></tr></thead><tbody><tr><td>곡선이 아예 안 뜸</td><td>마이크 권한 확인 → 페이지 새로고침 → 안 되면 교사 기기 사용</td></tr><tr><td>곡선이 평평하게만 나옴</td><td>음성이 너무 작음. 입을 마이크에 더 가깝게</td></tr><tr><td>학생이 “차이가 없어요”라고 함</td><td>”수직축 눈금을 확대해 보세요” 또는 교사가 대신 확대</td></tr><tr><td>도구 사이트가 차단됨</td><td>사전에 <strong>학교 네트워크 관리자에게 허용 요청</strong>, 또는 학생 LTE 사용</td></tr></tbody></table>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-step-4-내-방언의-프로소디적-매력--한-단락-글쓰기-10분">🔨 Step 4: “내 방언의 프로소디적 매력” — 한 단락 글쓰기 (10분)</h2><a class="sl-anchor-link" href="#-step-4-내-방언의-프로소디적-매력--한-단락-글쓰기-10분"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “🔨 Step 4: “내 방언의 프로소디적 매력” — 한 단락 글쓰기 (10분)”</span></a></div>
+<div class="sl-heading-wrapper level-h3"><h3 id="이-활동의-의도-3">이 활동의 의도</h3><a class="sl-anchor-link" href="#이-활동의-의도-3"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “이 활동의 의도”</span></a></div>
+<p>체험을 <strong>언어로 포착</strong>하는 단계입니다. 국어 교과 연계 지점이며, 3차시(이 수업이 이어진다면) 심화 토의의 씨앗이 됩니다.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="교사-스크립트">교사 스크립트</h3><a class="sl-anchor-link" href="#교사-스크립트"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “교사 스크립트”</span></a></div>
+<blockquote>
+<p>“자, 마지막 활동입니다. 7분 안에 <strong>딱 한 단락, 5문장 정도</strong> 써볼 거예요.
+주제는 ‘<strong>내 지역 방언(또는 내 말투)의 프로소디적 매력</strong>’이에요.
+오늘 배운 세 단어 — 음높이, 강세, 리듬 — 중에 <strong>최소 하나는 꼭</strong> 써주세요.”</p>
+</blockquote>
+<blockquote>
+<p>“다 쓴 사람은 옆 짝꿍이랑 바꿔 읽고, 제일 인상 깊은 문장에 동그라미 쳐주세요.
+이따 두 명 낭독 시킬 거예요.”</p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="글쓰기-틀-학습지-하단">글쓰기 틀 (학습지 하단)</h3><a class="sl-anchor-link" href="#글쓰기-틀-학습지-하단"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “글쓰기 틀 (학습지 하단)”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>문장 번호</th><th>안내</th></tr></thead><tbody><tr><td>1</td><td>내 지역/집안의 말투는 ______ 이다.</td></tr><tr><td>2</td><td>오늘 피치 곡선에서 나는 ______ 을(를) 발견했다.</td></tr><tr><td>3</td><td>이것은 음높이/강세/리듬 중 ______ 의 특징이다.</td></tr><tr><td>4</td><td>이런 특징은 마치 ______ 같은 느낌을 준다.</td></tr><tr><td>5</td><td>나는 이 말투가 ______ 때문에 음악적이라고 생각한다.</td></tr></tbody></table>
+<div class="sl-heading-wrapper level-h3"><h3 id="예시-답안-교사-참고용">예시 답안 (교사 참고용)</h3><a class="sl-anchor-link" href="#예시-답안-교사-참고용"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “예시 답안 (교사 참고용)”</span></a></div>
+<blockquote>
+<p>“우리 할머니가 쓰시는 전라도 말은 끝이 길게 늘어진다. 오늘 ‘밥 먹었나-?‘를 녹음했더니 마지막 음절의 곡선이 길게 흘러가는 걸 발견했다. 이것은 <strong>리듬</strong>의 특징이다. 이 늘어짐은 마치 발라드의 마지막 소절이 여운을 남기며 사라지는 것 같다. 나는 이 말투가 <strong>사람을 서두르지 않게 만드는 여유</strong> 때문에 음악적이라고 생각한다.”</p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="공유-남은-2-3분">공유 (남은 2-3분)</h3><a class="sl-anchor-link" href="#공유-남은-2-3분"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “공유 (남은 2-3분)”</span></a></div>
+<p>자원자 2명 낭독. 교사는 <strong>판단하지 말고 한 문장으로 되비춰주기</strong>.</p>
+<blockquote>
+<p>“와, ‘여유 때문에 음악적’이라는 표현 좋네요.
+또 한 명? … ‘경상도 말은 힙합 같다’고 썼구나. 이유가 뭐였지?”</p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="예상-학생-반응--교사-대응-3">예상 학생 반응 &#x26; 교사 대응</h3><a class="sl-anchor-link" href="#예상-학생-반응--교사-대응-3"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “예상 학생 반응 &#x26; 교사 대응”</span></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>학생 반응</th><th>교사 대응</th></tr></thead><tbody><tr><td>”저희 동네 방언 없어서 못 쓰겠어요"</td><td>"‘서울 표준어’도 하나의 말투예요. 그 특징을 써봐요."</td></tr><tr><td>"5문장 못 채우겠어요"</td><td>"3문장도 괜찮아요. 내용이 더 중요."</td></tr><tr><td>"읽기 부끄러워요”</td><td>강요하지 말 것. 자원자만.</td></tr></tbody></table>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="️-이-차시에서-조심할-점">⚠️ 이 차시에서 조심할 점</h2><a class="sl-anchor-link" href="#️-이-차시에서-조심할-점"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “⚠️ 이 차시에서 조심할 점”</span></a></div>
+<ol>
+<li><strong>“표준어가 더 낫다/방언이 더 낫다”의 위계를 만들지 마세요.</strong> 둘은 <strong>다른 음악 장르</strong>일 뿐입니다.</li>
+<li><strong>특정 지역 출신 학생의 말투를 놀림거리로 만들지 않도록</strong> 교실 분위기를 잡아주세요. 웃음이 나오는 건 괜찮지만, 특정 학생을 지목해 “해봐”는 금물.</li>
+</ol>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-차시-정리--학생이-가져가야-할-것">✅ 차시 정리 — 학생이 가져가야 할 것</h2><a class="sl-anchor-link" href="#-차시-정리--학생이-가져가야-할-것"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “✅ 차시 정리 — 학생이 가져가야 할 것”</span></a></div>
+<p>교사가 마지막 1분에 칠판에 남기는 문장:</p>
+<blockquote>
+<p><strong>“말에도 멜로디가 있다. 방언은 그 멜로디가 더 선명하게 살아있는 말이다.”</strong></p>
+</blockquote>
+<div class="sl-heading-wrapper level-h3"><h3 id="점검-질문-종이-반제출-또는-구두">점검 질문 (종이 반제출 또는 구두)</h3><a class="sl-anchor-link" href="#점검-질문-종이-반제출-또는-구두"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “점검 질문 (종이 반제출 또는 구두)”</span></a></div>
+<ol>
+<li>프로소디의 세 요소는?</li>
+</ol>
+<details><summary>정답 확인</summary>음높이(Pitch), 강세(Stress), 리듬(Rhythm)</details>
+<ol start="2">
+<li>같은 문장인데 방언이 더 “노래 같다”고 느껴지는 이유를 한 문장으로?</li>
+</ol>
+<details><summary>정답 확인</summary>예시: 표준어에 비해 음높이의 오르내림(또는 리듬의 늘어짐)이 더 선명하게 드러나기 때문이다.</details>
+<ol start="3">
+<li>오늘 내 목소리 피치 곡선에서 가장 인상 깊었던 부분은? (자유 응답)</li>
+</ol>
+<hr>
+<div class="sl-heading-wrapper level-h2"><h2 id="-3차시-미리보기">🔗 3차시 미리보기</h2><a class="sl-anchor-link" href="#-3차시-미리보기"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “🔗 3차시 미리보기”</span></a></div>
+<blockquote>
+<p>“다음 시간엔 오늘 발견한 ‘방언의 멜로디’를 <strong>실제 노래와 연결</strong>해볼 거예요.
+왜 K-POP엔 방언이 잘 안 쓰일까? 이날치 ‘범 내려온다’는 왜 성공했을까?
+<strong>방언의 음악성이 실제 음악 작품에서 어떻게 쓰이는지</strong> 분석하는 시간이 됩니다.”</p>
+</blockquote>
+<hr>
+<div class="sl-heading-wrapper level-h3"><h3 id="-부록-교사용-체크리스트-수업-전날">📎 부록: 교사용 체크리스트 (수업 전날)</h3><a class="sl-anchor-link" href="#-부록-교사용-체크리스트-수업-전날"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only">섹션 제목: “📎 부록: 교사용 체크리스트 (수업 전날)”</span></a></div>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> 세 지역 음원 3개 재생 테스트 완료</li>
+<li class="task-list-item"><input type="checkbox" disabled> 피치 분석 도구 학교 네트워크에서 접속 확인</li>
+<li class="task-list-item"><input type="checkbox" disabled> 백업용 피치 곡선 이미지 슬라이드 준비</li>
+<li class="task-list-item"><input type="checkbox" disabled> 학습지 20부 인쇄</li>
+<li class="task-list-item"><input type="checkbox" disabled> 교사 본인 녹음 시범용 문장 1회 연습</li>
+<li class="task-list-item"><input type="checkbox" disabled> 특정 지역 출신 학생 사전 귀띔 (필요 시)</li>
+</ul> </div> <footer class="sl-flex astro-3yyafb3n"> <div class="meta sl-flex astro-3yyafb3n">   </div> <div class="pagination-links print:hidden astro-u2l5gyhi" dir="ltr"> <a href="/rhythm-voices-260418/chapter01/" rel="prev" class="astro-u2l5gyhi"> <svg aria-hidden="true" class="astro-u2l5gyhi astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg> <span class="astro-u2l5gyhi"> 이전 페이지 <br class="astro-u2l5gyhi"> <span class="link-title astro-u2l5gyhi">왜 표준어만 부르는 걸까? — 핵심 질문과 문제 상황 만나기 (1차시)</span> </span> </a>  </div>   </footer>  </div> </div>   </main> </div> </div>  </div> </div>  </body></html>
